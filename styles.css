@@ -1,0 +1,128 @@
+body {
+    background-color: #252525;
+    font-family: 'Fira Code', monospace;
+    color: rgb(77, 77, 77);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+    overflow: hidden;
+}
+
+.footer {
+    position: fixed;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    color: rgb(77, 77, 77);
+    font-size: 14px;
+    padding: 5px 10px;
+}
+
+
+.container {
+    max-width: 800px;
+    padding: 20px;
+    box-sizing: border-box;
+    animation: fadeInSlideUpText 1.5s ease-out forwards;
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+
+@keyframes fadeInSlideUpText {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+a {
+    color: rgb(77, 77, 77);
+}
+
+.links {
+    color: rgb(77, 77, 77);
+    transition: 0.2s color;
+}
+
+.links:hover {
+    color: white
+}
+
+@keyframes fadeInSlideUpImage {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@keyframes slowRotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2.5em;
+}
+
+p {
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 800px;
+    padding: 20px;
+    box-sizing: border-box;
+   
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+.container.show-content {
+    animation: fadeInSlideUpText 1.5s ease-out forwards;
+}
+
+@keyframes fadeInSlideUpText {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.symbol-image {
+    width: 100px;
+    height: auto;
+    margin-bottom: 20px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    animation:
+        fadeInSlideUpImage 1.0s ease-out 2s forwards,
+        slowRotate 15s linear 2s infinite;
+    opacity: 0;
+    transform: translateY(20px);
+}
